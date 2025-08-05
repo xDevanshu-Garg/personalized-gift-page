@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <audio id="clickSound" preload="auto">
+        <source src="sound.wav" type="audio/wav">
+    </audio>
+    <audio id="buttonSound" preload="auto">
+        <source src="sound2.mp3" type="audio/mpeg">
+    </audio>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Songs For You</title>
+    <link rel="stylesheet" href="Songs.css"/>
+    <link rel="stylesheet" href="effects.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <button class="back-btn" onclick="window.location.href='OurStory.html'">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+        </svg>
+    </button>
+    <div class="container">
+        <h1>Songs For you my lady</h1>
+        
+        <div class="songs-container">
+            <div class="song-card">
+                <div class="album-art" style="background-image: url('image1.jpg');"></div>
+                <div class="song-info">
+                    <h2>Simroon Tera Naam</h2>
+                    <p>by Manan Bhardwaj</p>
+                    <div class="player-container">
+                        <button class="play-btn">Play</button>
+                        <div class="player-controls hidden">
+                            <div class="timeline">
+                                <div class="progress"></div>
+                            </div>
+                            <div class="time-info">
+                                <span class="current-time">0:00</span>
+                                <span class="duration">0:00</span>
+                            </div>
+                            <audio src="STN.mp3"></audio>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="song-card">
+                <div class="album-art" style="background-image: url('image2.jpg');"></div>
+                <div class="song-info">
+                    <h2>Lag Ja Gale Se Phir</h2>
+                    <p>by Lata Mangeshkar</p>
+                    <div class="player-container">
+                        <button class="play-btn">Play</button>
+                        <div class="player-controls hidden">
+                            <div class="timeline">
+                                <div class="progress"></div>
+                            </div>
+                            <div class="time-info">
+                                <span class="current-time">0:00</span>
+                                <span class="duration">0:00</span>
+                            </div>
+                            <audio src="LJG.mp3"></audio>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            Made with <span class="heart">❤️</span> For You!
+        </div>
+    </div>
+    <script src="effects.js"></script>
+    <script src="player.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <audio id="clickSound" preload="auto">
+        <source src="sound.wav" type="audio/wav">
+    </audio>
+    <audio id="buttonSound" preload="auto">
+        <source src="sound2.mp3" type="audio/mpeg">
+    </audio>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why Only You?</title>
+    <link rel="stylesheet" href="WhyYou.css"/>
+    <link rel="stylesheet" href="effects.css"/>
+</head>
+<body>
+    <button class="back-btn" onclick="window.location.href='index.html'">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+        </svg>
+    </button>
+    <div class="container">
+        <h2>Why Only You?</h2>
+        <div class="reasons">
+            <div class="reason">
+                <span>🌞</span>
+                <h3>Your Daily Smile</h3>
+                <p>Makes my day shine</p>
+            </div>
+            <div class="reason">
+                <span>😂</span>
+                <h3>Your Humor</h3>
+                <p>Laughs at my bad jokes</p>
+            </div>
+            <div class="reason">
+                <span>🎵</span>
+                <h3>Your Sweet Voice</h3>
+                <p>Free Tharapy</p>
+            </div>
+            <div class="reason">
+                <span>🥺</span>
+                <h3>Your Affection</h3>
+                <p>It's Above Stars</p>
+            </div>
+            <div class="reason">
+                <span>✨</span>
+                <h3>Your Eyes</h3>
+                <p>Contains Universe</p>
+            </div>
+            <div class="reason">
+                <span>🌟</span>
+                <h3>Everything About You</h3>
+                <p>Just perfect as you are</p>
+            </div>
+        </div>
+        <button class="why-me-btn">But Why Me? 🤔</button>
+    </div>
+    <script>
+        document.querySelector('.why-me-btn').addEventListener("click", () => {
+            window.location.href = "WhyMe.html";
+        });
+    </script>
+    <script src="effects.js"></script>
+</body>
+</html>
